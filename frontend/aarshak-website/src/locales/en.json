@@ -1,0 +1,359 @@
+{
+    "nav": {
+        "products": "Products",
+        "projects": "Projects",
+        "joinUs": "Work With Us",
+        "team": "Our Team",
+        "about": "About Us",
+        "contact": "Contact Us",
+        "faq": "FAQ"
+    },
+
+    "hero": {
+        "title": "Arshak, Committed to Quality, Dedicated to Your Trust",
+        "slogan": {
+            "line1": "We believe in one principle;",
+            "line2": "Trust is not accidental, it is the result of commitment."
+        },
+        "description": {
+            "line1": "At Arshak, supplying products is more than a transaction.",
+            "line2": "It is a commitment that begins with product selection and continues until customer satisfaction."
+        },
+
+        "customerPanel": "Customer Portal",
+        "catalog": "Product Catalog"
+    },
+    "brands": {
+        "title": "Trusted Brands",
+        "items": [
+            "Polymer Toos",
+            "Yazd Polymer",
+            "BTS",
+            "Iso Pipe",
+            "New Pipe",
+            "Mahshahre Ma",
+            "Azin",
+            "Polymer Golpaygan",
+            "Tak Setare Golpaygan",
+            "Pimtash",
+            "Abrash",
+            "Ata Pipe",
+            "Iran Pipe",
+            "Multi Pipe",
+            "Imen Ab",
+            "Bastiran",
+            "Saze Bast",
+            "Tangit Germany",
+            "Target Razi"
+        ]
+    },
+    "benefits": {
+        "eyebrow": "Partnership Opportunities",
+        "title": "How to Join Arshak?",
+        "description": "Join Arshak's sales network by introducing construction projects and connecting project owners with our team. We support you throughout the product supply and sales process, creating a professional and rewarding partnership.",
+        "button": "Apply to Become a Sales Partner",
+        "items": [
+            {
+                "icon": "building",
+                "title": "Project Introduction",
+                "description": "Introduce construction projects that have not yet reached the installation stage, helping them discover Arshak products and services through you."
+            },
+            {
+                "icon": "meeting",
+                "title": "Meeting & Coordination",
+                "description": "A joint meeting between the project representative, Arshak sales team, and management will be held to identify required products and discuss financial details and cooperation terms."
+            },
+            {
+                "icon": "purchase",
+                "title": "Product Purchase",
+                "description": "The proforma invoice for the project's required products is finalized, followed by the purchase from Arshak."
+            },
+            {
+                "icon": "commission",
+                "title": "Commission Payment",
+                "description": "After product delivery and full payment of the purchase invoice, your sales commission will be calculated and paid in cash."
+            }
+        ]
+    },
+    "features": {
+        "eyebrow": "Why Arshak?",
+        "title": "The Arshak Advantages",
+        "description": "What sets Arshak apart goes beyond its extensive product range. By combining fair pricing, integrated services, consistent support, and a commitment to customer satisfaction, we deliver a reliable and distinctive product-sourcing experience.",        "items": [
+            {
+                "icon": "packageSearch",
+                "title": "Extensive Product Range",
+                "description": "With over 3,800 products, we provide a wide range of project essentials from a single, reliable supplier."
+            },
+            {
+                "icon": "wallet",
+                "title": "Flexible Payment Options",
+                "description": "We offer cash and installment payment plans tailored to our customers' needs and financial circumstances."
+            },
+            {
+                "icon": "clipboardCheck",
+                "title": "Consistent Request Follow-up",
+                "description": "We regularly follow up on customer requests and provide accurate, system-generated proforma invoices promptly."
+            },
+            {
+                "icon": "truck",
+                "title": "Fast Delivery & Logistics",
+                "description": "We arrange prompt delivery of purchased products to locations throughout the city at the lowest possible cost."
+            },
+            {
+                "icon": "badgeDollarSign",
+                "title": "Competitive Pricing",
+                "description": "By continuously monitoring market conditions and maintaining low profit margins, we offer competitive and fair prices."
+            },
+            {
+                "icon": "headset",
+                "title": "Expert Sales Consultation",
+                "description": "We provide technical guidance to help customers select products that match their project requirements, specifications, and budget."
+            },
+            {
+                "icon": "fileChartColumn",
+                "title": "Financial Transparency",
+                "description": "Customers can access their order history, invoices, payments, financial documents, and account status."
+            },
+            {
+                "icon": "messagesSquare",
+                "title": "After-Sales Support",
+                "description": "Our relationship with customers continues after an order is placed, with ongoing support and follow-up on any issues."
+            },
+            {
+                "icon": "refreshCcw",
+                "title": "Product Returns",
+                "description": "Product returns and refunds are handled in accordance with the company's return policies and conditions."
+            }
+        ]
+    },
+    "services": {
+        "eyebrow": "Organizational Structure",
+        "title": "Arshak Departments",
+        "description": "At Arshak, specialized departments work together to ensure a coordinated and high-quality process for product sourcing, sales, and customer service.",
+        "items": [
+            {
+                "title": "Sales Department",
+                "description": "Responsible for customer relations, product introductions, quotations, proforma invoices, and order follow-ups."
+            },
+            {
+                "title": "Administration Department",
+                "description": "Responsible for administrative operations, internal coordination, documentation, and organizational support."
+            },
+            {
+                "title": "Warehouse & Logistics Department",
+                "description": "Responsible for inventory management, order preparation, goods dispatch, and delivery coordination."
+            },
+            {
+                "title": "Information Technology Department",
+                "description": "Responsible for software development and maintenance, IT infrastructure, and improving digital processes."
+            }
+        ]
+    },
+    "testimonials": {
+        "eyebrow": "Testimonials",
+        "title": "What Our Clients Say About Arshak"
+    },
+    "reviews": [
+        {
+            "name": "Hamid Reza Alimi",
+            "userName": "Nab Holding Project Manager",
+            "comment": "We have had the privilege of collaborating with Mr. Pournasrollah on Nab Holding projects since 2017. Over the years, our cooperation has extended to the development of more than 500 Mehr Housing units, as well as seven projects in Mashhad.",
+            "rating": 5,
+            "image": "/images/testimonials/alimi.jpg"
+        },
+        {
+            "name": "Mr Parande",
+            "userName": "Grade 1 Building Supervisor",
+            "comment": "I have used Polymer Toos pipes and fittings in various projects undertaken by the Housing Foundation, including Saba, Shams, and Chaheshk. On average, the brand’s products have been used in approximately 100 residential units in each project.",
+            "rating": 5,
+            "image": "/images/testimonials/parande.jpg"
+        },
+        {
+            "name": "Omid Molla Hosseini",
+            "userName": "Facilities Manager, Ferdowsi University of Mashhad",
+            "comment": "we procured the required multilayer and PVC pipes for the sewage, heating, and water supply systems from Polymer Toos,\n\nstrengths of this collaboration were the timely delivery of materials and the flexibility and support provided regarding the project's financial arrangements, both of which contributed significantly to the smooth progress of the work.",
+            "rating": 5,
+            "image": "/images/testimonials/molahoseini.jpg"
+        },
+        {
+            "name": "Ali Ghayour",
+            "userName": "Site Supervisor, Noor Holding Projects",
+            "comment": "For most of Noor Holding’s projects, we work with Mr. Pournasrollah to procure the required products, including PVC, multilayer, and polyethylene pipes and fittings. We are highly satisfied with the company’s performance, product quality, and customer service. Their reliable support and services have significantly contributed to making our project execution smoother and more efficient.",
+            "rating": 5,
+            "image": "/images/testimonials/ghayour.jpg"
+        }
+    ],
+    "team": {
+        "eyebrow": "Our Team",
+        "title": "Meet the Arshak Team",
+        "description": "Behind Arshak is a dedicated and experienced team working together to deliver the best possible service to our customers.",
+        "members": [
+            {
+                "firstName": "Mostafa",
+                "lastName": "Pournasrollah",
+                "positions": ["Arshak General Manager"],
+                "socialLinks": {
+                    "instagram": "https://instagram.com/mostafap1986",
+                    "linkedin": "https://linkedin.com/in/aarshakco",
+                    "telegram": "https://t.me/aarshakco",
+                    "whatsapp": "https://wa.me/989153383558"
+                }
+            },
+            {
+                "firstName": "Mahya",
+                "lastName": "Pourhasan",
+                "positions": ["IT Manager", "Web Designer"],
+                "socialLinks": {
+                    "instagram": "https://instagram.com/mahya.pourhasan",
+                    "whatsapp": "https://wa.me/989374912895?s=p",
+                    "github": "https://github.com/username"
+                }
+            },
+            {
+                "firstName": "Samira",
+                "lastName": "Motamedian",
+                "positions": ["Administrative Team Supervisor", "Office Manager"],
+                "socialLinks": {
+                    "telegram": "https://t.me/aarshakco",
+                    "whatsapp": "https://wa.me/989153383558"
+                }
+            },
+            {
+                "firstName": "Zahra",
+                "lastName": "Ghavami",
+                "positions": ["Administrative Specialist", "Sales Specialist"],
+                "socialLinks": {
+                    "telegram": "https://t.me/aarshakco",
+                    "whatsapp": "https://wa.me/989153383558"
+                }
+            },
+            {
+                "firstName": "Maryam",
+                "lastName": "Mahdinezhad",
+                "positions": ["Administrative Specialist"],
+                "socialLinks": {
+                    "telegram": "https://t.me/aarshakco",
+                    "whatsapp": "https://wa.me/989153383558"
+                }
+            },
+            {
+                "firstName": "Hamta",
+                "lastName": "Barati",
+                "positions": ["Sales Manager", "Content Creator"],
+                "socialLinks": {
+                    "instagram": "https://instagram.com/hamta.baratii",
+                    "telegram": "https://t.me/aarshakco",
+                    "whatsapp": "https://wa.me/989153383558"
+                }
+            },
+            {
+                "firstName": "Mojtaba",
+                "lastName": "Javanbakht",
+                "positions": ["Logistics Manager", "Goods Distribution Manager"],
+                "socialLinks": {
+                    "telegram": "https://t.me/aarshakco",
+                    "whatsapp": "https://wa.me/989153383558"
+                }
+            },
+            {
+                "firstName": "Mohammad Hasan",
+                "lastName": "Ghamari",
+                "positions": ["Warehouse Manager"],
+                "socialLinks": {
+                    "telegram": "https://t.me/aarshakco",
+                    "whatsapp": "https://wa.me/989153383558"
+                }
+            }
+        ]
+    },
+    "contact": {
+        "eyebrow": "Contact Us",
+        "title": "Get in Touch with Arshak",
+        "description": "For consultation, product price inquiries, or more information about Arshak's services, feel free to contact us through the channels below.",
+        "addressTitle": "Address",
+        "address": "No. 27, Corner of Shirin 19, Felestin 15, Ahmadabad Boulevard, Mashhad, Iran",
+        "workingHoursTitle": "Working Hours",
+        "workingHours": [
+            "Saturday – Wednesday",
+            "8 – 15",
+            "Thursday",
+            "8 – 13"
+        ],
+        "phoneTitle": "Phone Number",
+        "phone": ["+98 915 338 3558", "0513 8888471"],
+        "emailTitle": "Email",
+        "email": "info{'@'}aarshak.ir",
+        "firstName": "First Name",
+        "lastName": "Last Name",
+        "subject": "Subject",
+        "messageTitle": "Message",
+        "subjectPlaceHolder": "Subject...",
+        "messagePlaceHolder": "Your message..."
+    },
+
+    "faq": {
+        "eyebrow": "FAQ",
+        "title": "Frequently Asked Questions",
+        "items": [
+            {
+                "question": "What is Arshak's product return policy?",
+                "answer": "After the returned items have been inspected by an Arshak representative, the return will be processed either at the current market price or with a 10% deduction, depending on the circumstances.",
+                "value": "item-1"
+            },
+            {
+                "question": "What are the installment and credit payment options?",
+                "answer": "Following customer credit assessment and consultation with Arshak's management, various payment plans and pricing options will be offered based on the customer's circumstances.",
+                "value": "item-2"
+            },
+            {
+                "question": "Does a proforma invoice expire if its approval process takes longer than expected?",
+                "answer": "The proforma invoice will not be cancelled; however, prices will be updated according to current market conditions. Please note that quoted prices are valid for 24 hours.",
+                "value": "item-3"
+            },
+            {
+                "question": "How can customers access their financial records and purchase details?",
+                "answer": "All customers can use their mobile phone number to log in to their personal portal on Arshak's website at aarshak.ir, where they can review their financial records and purchase history.",
+                "value": "item-4"
+            },
+            {
+                "question": "How can I join the Arshak team?",
+                "answer": "You can join Arshak as a sales representative by introducing construction projects that have not yet reached the installation stage.",
+                "value": "item-5"
+            }
+        ],
+        "moreQuestions": "Still have questions?",
+        "contactUs": "Contact us"
+    },
+
+    "footer": {
+        "description": "Specialized supplier of pipes, fittings, and installation materials",
+        "contactTitle": "Contact Us",
+        "phone1": "+98 51 3888 8471",
+        "phone2": "+98 915 338 3558",
+        "sendMessage": "Send a Message",
+        "socialTitle": "Social Media",
+        "domesticTitle": "Local Networks",
+        "instagram": "Instagram",
+        "telegram":"Telegram",
+        "whatsapp": "Whatsapp",
+        "rubika": "Rubika",
+        "eitaa" : "Eitaa",
+        "bale": "Bale",
+        "socialLinks": {
+            "instagram": "https://instagram.com/aarshakco",
+            "telegram": "https://t.me/aarshakco",
+            "whatsapp": "https://wa.me/989153383558",
+            "eitaa": "https://eitaa.com/aarshakco",
+            "rubika": "https://rubika.ir/aarshakco",
+            "bale": "https://ble.ir/aarshakco"
+        },
+        "quickLinksTitle": "Quick Links",
+        "cooperation": "Work with Arshak",
+        "advantages": "Our Advantages",
+        "testimonials": "Customer Reviews",
+        "team": "Our Team",
+        "faq": "Frequently Asked Questions",
+        "credit": "Designed & Developed by",
+        "webDeveloper" : "Mahya Pourhasan"
+    }
+}

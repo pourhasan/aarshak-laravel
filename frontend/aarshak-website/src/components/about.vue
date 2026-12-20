@@ -4,7 +4,7 @@
             <img
                 src="/images/about/arshak-about.png"
                 alt="درباره مجموعه آرشاک"
-                class="w-full aspect-[2/1] object-cover"
+                class="w-full h-auto object-contain"
             />
         </div>
     </section>

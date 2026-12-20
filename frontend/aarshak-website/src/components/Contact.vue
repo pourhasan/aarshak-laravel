@@ -28,6 +28,7 @@ const contactForm = reactive<ContactFormeProps>({
 
 const invalidInputForm = ref<boolean>(false);
 const { tm } = useI18n();
+const { locale } = useI18n()
 
 const phones = computed(() => tm("contact.phone") as string[]);
 const handleSubmit = () => {
@@ -83,6 +84,7 @@ const handleSubmit = () => {
                       :key="phone"
                       :href="'tel:' + phone.replace(/\s/g, '')"
                       dir="ltr"
+                      :class="locale === 'fa' ? 'block text-right' : 'block text-left'"
                   >
                       {{ phone }}
                   </a>
